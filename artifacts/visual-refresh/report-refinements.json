@@ -1,0 +1,36 @@
+{
+  "flipQuestion": "两页都读完了，你想向对方确认什么？",
+  "flipDesktop": {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1425,
+    "overflow": false
+  },
+  "lens": {
+    "quote": "看到群里还有消息，我以为你不想来。",
+    "fact": "看见对方消息",
+    "guess": "对方不想来",
+    "canDelete": true,
+    "canRewrite": true
+  },
+  "roomMobile": {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "overflow": false
+  },
+  "roomBoundaryMobile": "这一页，先留给你自己。",
+  "roomDesktop": {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1425,
+    "overflow": false
+  },
+  "roomBoundaryDesktop": "这一页，先留给你自己。",
+  "checks": {
+    "questionFollowedFlip": true,
+    "lensControls": true,
+    "noOverflow": true,
+    "boundaryVisible": true
+  }
+}

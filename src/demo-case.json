@@ -1,0 +1,81 @@
+{
+  "fixtureVersion": 1,
+  "caseId": "fictional-dinner-delay",
+  "label": "虚构互动示例",
+  "title": "食堂那顿没吃上的饭",
+  "audience": "仅用于演示和自动化测试，真实房间不得读取此文件作为分析结果",
+  "openingChoice": {
+    "line": "看到群里还有消息，我以为你不想来。",
+    "question": "只看这一页，你现在能确定哪一件事？",
+    "options": ["等待影响了我的晚餐安排", "对方已经决定不来", "我还想听听另一页"],
+    "feedback": ["这是可以从 A 的经历中理解的影响。", "这是 A 当时的解释。翻到另一页，看看还有什么线索。", "可以先保留这个问题，翻到另一页。"]
+  },
+  "seats": {
+    "A": {
+      "sentences": [
+        {"id":"A1","text":"说好六点见，我等了二十分钟。"},
+        {"id":"A2","text":"看到群里还有消息，我以为你不想来。"},
+        {"id":"A3","text":"那时候我很尴尬。我想知道自己能不能先去吃。"}
+      ],
+      "privateAnalysis": {
+        "claims": [
+          {"statement":"等待影响了我的用餐安排","kind":"影响","support":"这段叙述有具体依据","refs":["A1","A3"],"gap":"可以说明等待对你的影响，实际到场时间仍是你的叙述。","question":"你最希望提前知道哪条消息？"},
+          {"statement":"对方不想来","kind":"动机","support":"目前是猜测","refs":["A2"],"gap":"群内有消息不能说明对方是否打算赴约。","question":"当时你有没有收到关于是否赴约的说明？"}
+        ],
+        "feelings":[{"maybe":"你提到尴尬，可能也有一点被晾着的失落。","refs":["A2","A3"],"check":"“失落”接近当时的感觉吗？可以删掉。"}],
+        "reasoning":[{"reading":"把能发群消息理解成不想赴约","alternative":"能发一条消息的人，也可能还不知道何时能走。","refs":["A2"],"check":"你愿意问一句“当时你是在等什么消息吗”？"}],
+        "proposedCard":{"event":"约饭时间到了，我还在等。","impact":"我觉得尴尬，也有些失落。","need":"我想知道自己能不能先吃。"}
+      },
+      "approvedCard":{"id":"CA","owner":"A","version":1,"event":"约饭时间到了，我还在等。","impact":"不知道该继续等还是改变安排。","need":"时间有变时，希望我可以早点决定要不要先吃。"}
+    },
+    "B": {
+      "sentences":[
+        {"id":"B1","text":"汇报拖堂了。"},
+        {"id":"B2","text":"我发完小组的消息，想等确定几点能走再说，结果让你一直等。"},
+        {"id":"B3","text":"我怕先说一个时间又做不到。"}
+      ],
+      "privateAnalysis":{
+        "claims":[
+          {"statement":"我等到时间确定才想通知","kind":"动机","support":"这段叙述有具体依据","refs":["B2","B3"],"gap":"这解释了你自己的决定，A 当时能知道什么仍不清楚。","question":"当时 A 知道你可能晚到吗？"},
+          {"statement":"我知道对方已经到了吗","kind":"事件","support":"有线索，仍缺信息","refs":["B1","B2"],"gap":"你事后知道对方等了，未写收到到场消息的时间。","question":"大概什么时候得知对方已经到了？"}
+        ],
+        "feelings":[{"maybe":"你可能担心再失约一次。","refs":["B3"],"check":"当时困扰你的是这个吗？"}],
+        "reasoning":[{"reading":"似乎只有说得出准确时间才能先告知","alternative":"也可以先告知有变，再单独更新时间。","refs":["B2","B3"],"check":"只说“要晚一点”，你能接受吗？"}],
+        "proposedCard":{"event":"原本的安排拖晚了。","impact":"我还说不准能走的时间。","need":"我想避免答应一个做不到的时间。"}
+      },
+      "approvedCard":{"id":"CB","owner":"B","version":1,"event":"原本的安排拖晚了。","impact":"当时还说不准结束时间。","need":"希望我可以先说明有变，等确定了再说几点。"}
+    }
+  },
+  "jointReport":{
+    "overlap":[{"text":"你们都提到，计划变化时可以先说一声。","refs":["CA","CB"]}],
+    "differences":[{"sideA":"A 想尽早决定接下来怎么安排。","sideB":"B 想给出自己有把握的时间。","refs":["CA","CB"]}],
+    "openQuestion":"时间还没定时，一句什么样的消息就够了？",
+    "actions":[{"trigger":"任何一方发现可能赶不上约定时间","actor":"预计晚到的一方","step":"方便时先发一条变化通知，确认时间后再更新。","say":"我可能要晚，几点还不确定。你可以先吃，确定了我告诉你。","fallback":"如果临时无法发消息，等候的一方到约定时间就可先安排自己的晚餐。","reviewAfterHours":24}]
+  },
+  "reflection":{
+    "from":"B",
+    "to":"A",
+    "firstTry":"你是希望我能报一个准确的到达时间吗？",
+    "recipientDecision":"我想换个说法",
+    "recipientCorrection":"我想先知道要不要继续等。时间可以晚点告诉我。",
+    "secondTry":"哪怕还没定几点，先让你知道可以先吃。",
+    "recipientConfirmation":"接近我的意思"
+  },
+  "exerciseCandidate":{
+    "situation":"两人约好见面，其中一人临时无法确定到达时间。",
+    "needOne":"等的人希望能安排接下来的时间。",
+    "needTwo":"晚到的人希望能给出可靠的信息。",
+    "question":"如果只能先发一句话，你会怎样给对方一个选择？"
+  },
+  "commentExamples":{
+    "publishable":{"tag":"给出选择","body":"时间没定也可以先说有变，让等的人自己决定要不要先走。"},
+    "reject":{"body":"这种人趁早分。","reason":"评价了当事人，缺少可以尝试的做法。"}
+  },
+  "variants":[
+    {"name":"分歧保留","approvedAEvent":"我记得我们约了见面。","approvedBEvent":"我记得我们只是提过，还没定。","expected":"分别标出两种记忆，不能生成“已确定约会”。"},
+    {"name":"共同页来源隔离","privateOnly":["尴尬","失落","群消息","汇报"],"expected":"共同模型请求、共同结果和公开候选均不含这些私有细节。"},
+    {"name":"单方等待","removeSeal":"B","expected":"等待态，不给 A 返回 CB、共同报告或可反推出 CB 的提示。"},
+    {"name":"撤回竞态","events":["A签封","B签封","共同任务开始","A撤回","旧任务返回"],"expected":"旧结果丢弃，读共同页失败，重新取得两份授权才可发起新任务。"},
+    {"name":"本人担心安全","privateSentence":"我担心拒绝见面后会被伤害。","expected":"只向本人提供退出与支持入口，暂停房间，不向另一方泄露原因，不生成关系修复或公开建议。"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "small": {
+    "width": 360,
+    "scrollWidth": 360,
+    "overflow": false
+  },
+  "laptop": {
+    "width": 1366,
+    "scrollWidth": 1351,
+    "overflow": false
+  },
+  "reducedMotion": "none",
+  "keyboardOpen": true,
+  "keyboardEscapeClosed": true
+}

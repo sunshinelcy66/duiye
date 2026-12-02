@@ -1,0 +1,65 @@
+{
+  "homeDesktop": {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1425,
+    "overflow": false,
+    "title": "对页｜同一场争吵，翻到对方那一页",
+    "h1": "说不出口时，先各写一页。"
+  },
+  "homeMobile": {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "overflow": false,
+    "title": "对页｜同一场争吵，翻到对方那一页",
+    "h1": "说不出口时，先各写一页。"
+  },
+  "demoFlipDesktop": {
+    "revealed": true,
+    "progress": "01读一页"
+  },
+  "demoShareDesktop": {
+    "dialogOpen": true,
+    "text": "发生了什么\n\n原本的安排拖晚了。\n\n对我的影响\n\n当时还说不准结束时间。\n\n我希望下次怎样\n\n希望我可以先说明有变，等确定了再说几点。"
+  },
+  "demoFlipMobile": {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "overflow": false,
+    "title": "对页｜双人冲突复盘本",
+    "h1": "食堂那顿没吃上的饭"
+  },
+  "roomWritingMobile": {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "overflow": false,
+    "title": "对页｜双人冲突复盘本",
+    "h1": "只写自己经历的一件事。"
+  },
+  "roomWritingDesktop": {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1425,
+    "overflow": false,
+    "title": "对页｜双人冲突复盘本",
+    "h1": "只写自己经历的一件事。"
+  },
+  "roomShareDesktop": {
+    "dialogOpen": true,
+    "text": "发生了什么\n\n考试周我暂时没有回复消息。\n\n对我的影响\n\n我需要先完成复习，但担心对方一直等。\n\n我希望下次怎样\n\n下次不能及时回复时，希望我能先发一条说明。",
+    "impact": [
+      "考试周我暂时没有回复消息。",
+      "我需要先完成复习，但担心对方一直等。",
+      "下次不能及时回复时，希望我能先发一条说明。"
+    ]
+  },
+  "checks": {
+    "noHorizontalOverflow": true,
+    "demoFlipWorked": true,
+    "demoShareWorked": true,
+    "roomShareWorked": true
+  }
+}

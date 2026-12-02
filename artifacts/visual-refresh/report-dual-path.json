@@ -1,0 +1,58 @@
+{
+  "home": {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1425,
+    "overflow": false,
+    "h1": "说不出口时，先各写一页。"
+  },
+  "homeActions": [
+    "我想自己待一会儿 →",
+    "我们愿意聊一聊"
+  ],
+  "soloOpening": {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1440,
+    "overflow": false,
+    "h1": "如果等在门口的是你？"
+  },
+  "soloAngle": {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1440,
+    "overflow": false,
+    "h1": "那条迟迟没来的消息"
+  },
+  "soloEnd": {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1440,
+    "overflow": false,
+    "h1": "你可以停在这一页。"
+  },
+  "soloMobile": {
+    "h1": "如果等在门口的是你？",
+    "textareas": 0,
+    "overflow": false
+  },
+  "roomWritingDesktop": {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1425,
+    "overflow": false,
+    "h1": "只写自己经历的一件事。"
+  },
+  "roomWritingMobile": {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "overflow": false,
+    "h1": "只写自己经历的一件事。"
+  },
+  "checks": {
+    "dualHomeActions": true,
+    "soloNoTextarea": true,
+    "noOverflow": true
+  }
+}

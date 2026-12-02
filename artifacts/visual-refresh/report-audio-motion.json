@@ -1,0 +1,40 @@
+{
+  "opening": {
+    "display": "grid",
+    "animationName": "lift-cover",
+    "duration": "1.2s",
+    "titleVisible": true,
+    "primaryEnabled": true,
+    "audioPaused": true
+  },
+  "audio": {
+    "paused": false,
+    "currentTime": 0,
+    "label": "停止配乐"
+  },
+  "quiet": {
+    "quiet": true,
+    "audioPaused": false,
+    "jacketDisplay": "none",
+    "label": "恢复动效"
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "overflow": false,
+    "audioPaused": true
+  },
+  "checks": {
+    "openingRan": true,
+    "titleActionable": true,
+    "audioOptIn": true,
+    "mobileNoOverflow": true,
+    "quietHidesJacket": true,
+    "leaveCoverStopsAudio": true,
+    "manualQuietDisablesFlip": true
+  },
+  "manualQuiet": {
+    "quiet": true,
+    "animation": "none"
+  }
+}
